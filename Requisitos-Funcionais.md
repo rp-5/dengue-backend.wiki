@@ -7,5 +7,3 @@ RF04 |Registro da infestação em animais | 1:45 [Reunião](https://drive.google
 RF05 |Índice de infestação da dengue na região| 1:45 [Reunião](https://drive.google.com/drive/u/0/folders/1OxKauJBQaSxoMbCyKODHleCOA0OEQjid)| 
 RF06 |Registro da doença ao longo dos anos| 6:50 [Reunião](https://drive.google.com/drive/u/0/folders/1OxKauJBQaSxoMbCyKODHleCOA0OEQjid)|
 RF08 | Visualizar, excluir e editar agentes | 10:00 [Reunião](https://drive.google.com/drive/u/0/folders/1OxKauJBQaSxoMbCyKODHleCOA0OEQjid) | 
-RF09 | | | 
-RF10 | | | 
