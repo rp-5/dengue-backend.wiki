@@ -1,6 +1,6 @@
 **Nome**| Login do agente
 :---:|:---|
-**Descrição** | Login para acesso do sistema por parte dos agentes comunitários|
+**Descrição** | Login para acesso do sistema por parte dos agentes de endemias|
 **Atores** | Agente |
 **Prioridade** | Essencial |
 **Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03 |
