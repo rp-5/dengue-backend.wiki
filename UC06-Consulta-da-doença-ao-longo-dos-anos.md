@@ -1,4 +1,4 @@
-**Nome**| Registro da doença ao longo dos anos
+**Nome**| Consulta da doença ao longo dos anos
 :---:|:---|
 **Descrição** | Uma função para consulta da Dengue ao longo dos anos no RS |
 **Atores** | Usuário/Agente|
