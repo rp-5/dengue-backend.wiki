@@ -1,13 +1,13 @@
-**Nome**| Login do agente
+**Nome**| Login no sistema
 :---:|:---|
-**Descrição** | Login para acesso do sistema por parte dos agentes de endemias|
-**Atores** | Agente |
+**Descrição** | Login para acesso do sistema|
+**Atores** | Usuário |
 **Prioridade** | Essencial |
 **Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03 |
 **Pré-condições:** | Possuir um cadastro no sistema |
 **Pós-condições:** | Logado com sucesso no sistema|
 **Fluxo de eventos:**
-**Fluxo principal:**| 1. O Usuário acessa a página de login. 2. Usuário informa o email e senha 3. Usuário clica em Logar-se. 4. Sistema permite o acesso do agente ao sistema.|
+**Fluxo principal:**| 1. O Usuário acessa a página de login. 2. Usuário informa o email e senha 3. Usuário clica em Logar-se. 4. Sistema permite o acesso do usuário.|
 **Fluxo de exceção 1:**|2. Usuário informa o email e senha 3. Usuário clica em Logar-se. 4. Sistema informa que um dos campos está incorreto. 5. Sistema não efetua o login. |
 
 * [Home](https://github.com/rp-5/dengue/wiki)
