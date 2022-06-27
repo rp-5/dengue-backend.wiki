@@ -12,6 +12,7 @@
 **Fluxo de exceção 1:**|4. O Usuário preenche os campos, porém bota que não concluiu o Ensino fundamental. 5. Clica em cadastrar-se. 6. Sistema informa que não foi possível se cadastrar, pois é necessário ter concluído o Ensino Fundamental.|
 **Fluxo de exceção 2:**|4. O Usuário preenche os campos, porém seu certificado é inválido. 5. Clica em cadastrar-se. 6. Sistema informa que o certificado é inválido e impede o cadastro. |
 **Fluxo de exceção 3:**|4. O Usuário preenche os campos, porém seu email/cpf já estão em uso. 5. Clica em cadastrar-se. 6. Sistema informa que o email/cpf já foram cadastrados no sistema e impede o cadastro. |
+**Fluxo de exceção 4:**|4. O Usuário preenche os campos, porém seu comprovante é inválido. 5. Clica em cadastrar-se. 6. Sistema informa que o comprovante é inválido e impede o cadastro. |
 
 * [Home](https://github.com/rp-5/dengue/wiki)
 * [Requisitos Funcionais](https://github.com/rp-5/dengue/wiki/Requisitos-Funcionais)
