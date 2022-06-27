@@ -10,7 +10,7 @@ RF07 | [Visualizar, excluir e editar agentes](https://github.com/rp-5/dengue/wik
 RF08 | [Consulta infestação humanos](https://github.com/rp-5/dengue/wiki/UC08-Consulta-infestação-humanos) | E-mail |
 RF09 | [Consulta infestação animais](https://github.com/rp-5/dengue/wiki/UC09-Consulta-infestação-animais) | E-mail |
 RF10 | [Consulta infestação da dengue na região](https://github.com/rp-5/dengue/wiki/UC10-Consulta-infestação-da-dengue-na-região) | E-mail |
-RF11 | Registro de dados ao longo dos anos| E-mail |
+RF11 | [Registro de dados ao longo dos anos](https://github.com/rp-5/dengue/wiki/UC11-Registro-de-dados-ao-longo-dos-anos)| E-mail |
 
 * [Home](https://github.com/rp-5/dengue/wiki)
 * [Requisitos Não Funcionais](https://github.com/rp-5/dengue/wiki/Requisitos-Não-Funcionais)
