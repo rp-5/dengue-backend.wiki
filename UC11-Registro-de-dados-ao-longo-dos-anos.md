@@ -1,15 +1,13 @@
 **Nome**| Registro de dados ao longo dos anos
 :---:|:---|
 **Descrição** | O administrador poderá controlar os agentes que estão atualmente no sistema |
-**Atores** | Administrador |
+**Atores** | Secretaria(o) da saúde |
 **Prioridade** | Essencial |
 **Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03 |
-**Pré-condições:** | Estar logado como administrador |
-**Pós-condições:** | Acesso ao painel dos agentes |
+**Pré-condições:** | Estar logado como administrador / Ter checado um registro |
+**Pós-condições:** | Informações registradas |
 **Fluxo de eventos:**
-**Fluxo principal:**| 1. Administrador acessa uma listagem dos agentes. 2. O sistema exibe as informações de cada um dos agentes.|
-**Fluxo de alternativo 1:**| 1. Administrador acessa uma listagem dos agentes. 2. O sistema exibe as informações de cada um dos agentes. 3. Administrador clica em editar determinado agente. 5. Sistema exibe as informações para edição. 6. Administrador faz as mudanças e clica em salvar. 7. Sistema armazena as mudanças.|
-**Fluxo de alternativo 2:**|1. Administrador acessa uma listagem dos agentes. 2. O sistema exibe as informações de cada um dos agentes. 3. Administrador clica em excluir agente. 4. Sistema pergunta se ele realmente deseja excluir o agente. 5. Administrador confirma. 6. Sistema excluí agente.|
+**Fluxo principal:**| 1. A(o) secretária(o) após ter checado um registro de infestação clica em uma opção para passar as informações ao Índice ao longo dos anos 2. Passa as informações necessárias daquele registro para o índice ao longo dos anos. 3. Clica em Salvar. 4. Sistema informa que foi salvo com sucesso.|
 
 * [Home](https://github.com/rp-5/dengue/wiki)
 * [Requisitos Funcionais](https://github.com/rp-5/dengue/wiki/Requisitos-Funcionais)
