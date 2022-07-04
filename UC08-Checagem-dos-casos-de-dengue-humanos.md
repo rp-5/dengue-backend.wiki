@@ -1,6 +1,6 @@
 **Nome**| Checagem dos casos de dengue humanos
 :---:|:---|
-**Descrição** | A(o) secretária(o) da saúde consulta os dados do registro da infestação em um humano para poder registrar esse dado no índice ao longo dos anos|
+**Descrição** | A(o) secretária(o) da saúde consulta os dados do registro de casos de dengue em um humano para poder registrar esse dado no índice ao longo dos anos|
 **Atores** | Secretária(o) da saúde |
 **Prioridade** | Essencial |
 **Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03 |
