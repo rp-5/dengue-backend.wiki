@@ -5,7 +5,6 @@ RF02 |[CRUD Índice de infestação da dengue na região](https://github.com/rp-
 RF03 |[Consulta da doença ao longo dos anos](https://github.com/rp-5/dengue/wiki/UC06-Consulta-da-doença-ao-longo-dos-anos)| 6:50 [Reunião](https://drive.google.com/drive/u/0/folders/1OxKauJBQaSxoMbCyKODHleCOA0OEQjid)|
 RF04 | [Visualizar, excluir e editar agentes/secretárias(os)](https://github.com/rp-5/dengue/wiki/UC07-Visualizar,-excluir-e-editar-agentes-secretárias(os)) | 10:00 [Reunião](https://drive.google.com/drive/u/0/folders/1OxKauJBQaSxoMbCyKODHleCOA0OEQjid) |
 RF05 | [Checagem dos casos de dengue humanos](https://github.com/rp-5/dengue-backend/wiki/UC08-Checagem-dos-casos-de-dengue-humanos) | [E-mail](https://drive.google.com/drive/u/0/folders/1aA9ndHSZNPCqFTrEslI6elxNpN5czQxS) |
-RF06 | [Registro de dados ao longo dos anos](https://github.com/rp-5/dengue/wiki/UC11-Registro-de-dados-ao-longo-dos-anos)| [E-mail](https://drive.google.com/drive/u/0/folders/1aA9ndHSZNPCqFTrEslI6elxNpN5czQxS) |
 
 * [Home](https://github.com/rp-5/dengue/wiki)
 * [Requisitos Não Funcionais](https://github.com/rp-5/dengue/wiki/Requisitos-Não-Funcionais)
