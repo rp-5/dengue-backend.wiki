@@ -3,7 +3,7 @@
 **Descrição** | Uma função simples que registra se a região possui foco de Dengue|
 **Atores** | Agente |
 **Prioridade** | Essencial |
-**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03 |
+**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03, RNF04 |
 **Pré-condições:** | Estar logado no sistema |
 **Pós-condições:** | Registro da Dengue|
 **Fluxo de eventos:**
