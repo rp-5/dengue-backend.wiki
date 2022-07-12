@@ -3,7 +3,7 @@
 **Descrição** |Função para o registrar, editar, ver e excluir registro de casos de dengue em humanos|
 **Atores** | Agente/Administrador |
 **Prioridade** | Essencial |
-**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03 |
+**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03, RNF04 |
 **Pré-condições:** | Estar logado no sistema |
 **Pós-condições:** | Registrar, editar, ver ou excluir um registro|
 **Fluxo de eventos:**
